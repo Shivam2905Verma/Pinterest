@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  min-width: 100%;
+  display: flex;
+}
+
+.leftbar {
+  position: fixed;
+  height: 100%;
+  width: 5rem;
+  border-right: 1px solid gray;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem 1rem;
+  gap: 3.5rem;
+}
+
+.leftbar i {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-left: 5rem;
+}
+
+.navbar {
+  width: 100%;
+  height: 6rem;
+  position: relative;
+  box-sizing: border-box;
+  border-bottom: none;
+}
+
+.nav-inner {
+  width: 100%;
+  height: 6rem;
+  padding: 1rem;
+  gap: 1rem;
+  border: 1px solid gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-left: none;
+}
+
+.navbar input {
+  width: 100%;
+  background: #f0f0f1;
+  box-sizing: border-box;
+  height: 2rem;
+  font-size: 1.3rem;
+  border-radius: 0.5rem;
+  padding: 1.4rem;
+  border: none;
+  outline: none;
+}
+
+.navbar input:focus {
+  border: 2px solid #7fc0fe;
+}
+
+.account {
+  flex-shrink: 0;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  background-color: #fe9495;
+}
+
+.imagecontainer {
+  height: 100%;
+  max-width: 100%;
+}
+
+.allimages {
+  columns: 300px;
+}
+
+img{
+    width: 100%;
+    display: inline-block;
+}
+
+.searchedItem {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% - 2px);
+  max-height: 0;                /* collapsed */
+  overflow: hidden;             /* hide when collapsed */
+  border: 1px solid gray;
+  border-top: none;
+  border-left: none;
+  background: white;
+  transition: max-height 0.3s ease;
+  padding: 0 1.2rem;
+}
+
+.navbar:focus-within .searchedItem {
+  max-height: 500px;            /* enough space for content */
+}
+
+.searchedItem p{
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
